@@ -8,6 +8,8 @@
 
 Amélioration de la couleur des commentaires // (plus lumineux)
 
+Amélioration de la navigation
+
 Création du wiki sur GitHub
 
 ## MISE À JOUR V0.9  (06/02/2025) :
