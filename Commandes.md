@@ -1,5 +1,5 @@
 # Voici les commandes et leurs actions :
-`//` : commentaire
+`//` : commentaire (ne fait rien lors de l’exécution)
 
 `var_nom` : définir une variable ⚠️ n’oubliez pas le `var_` pour la définir, en revanche pas besoin pour l’utiliser dans un calcul par exemple. 
 
@@ -12,11 +12,26 @@
     Exemple 3 :
     var_n = 67*0.7 : la variable n est définie sur 46.9
 
-`nom` : renvoi la valeur de la variable (nom)
+`nom` : renvoi la valeur de la variable (nom) si elle a été définie
+
+    Exemple :
+    var_nom = "Pasfutfut"
+    afficher(nom) : affiche « Pasfutfut »
 
 `afficher()` : afficher du texte ou des variables
 
-`afficher(“salut “, nom)` : affiche salut et la valeur de la variable nom
+    Exemple 1 : 
+    afficher("Texte") : affiche « texte »
+
+    Exemple 2 :
+    afficher(5+4) : affiche 9
+
+    Exemple 3 :
+    var_variable = 3
+    afficher("Test = ", variable) : affiche « Test = 3 »
+
+    Exemple 4 :
+    afficher("salut ", nom) : affiche salut et la valeur de la variable nom
 
 `rep (nombre):`
 
@@ -24,6 +39,23 @@
 
 `fin rep` : répète (nombre) fois le code entre `rep` et `fin rep` ⚠️ n’oubliez pas le `fin rep`
 
-`!aide!` : affiche les commandes (à venir)
+    Exemple 1 :
+    var_n = 0
+    rep 5:
+    var_n = n+1
+    afficher(n)
+    fin rep
+
+Si on exécute le code cela donne :
+
+    1
+    2
+    3
+    4
+    5
 
 `stop` : arrête l’exécution du programme
+
+### À venir :
+
+`!aide!` : affiche les commandes (à venir)
