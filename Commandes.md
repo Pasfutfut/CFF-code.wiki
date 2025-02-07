@@ -56,6 +56,6 @@ Si on exécute le code cela donne :
 
 `stop` : arrête l’exécution du programme
 
-### À venir :
+`!commandes!` : affiche les commandes
 
-`!aide!` : affiche les commandes (à venir)
+### À venir :
