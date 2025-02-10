@@ -2,7 +2,7 @@
 
 **Commandes :**
 
--`!aide!` : pour afficher les commande
+-`!commandes!` : pour afficher les commande
 
 -`stop` : pour interrompre l’exécution
 
