@@ -3,7 +3,9 @@
 **Commandes :**
 
 -`entrer()` : pour que l’utilisateur du programme puisse entrer du texte
+
 -`[entrée]` : renvoie ce que l’utilisateur a entré en dernier
+
 -`:suppr: (touche)` : définie la touche supprimer sur (touche) 
 
 ## MISE À JOUR V0.9.5 (07/02/2025) :
