@@ -56,6 +56,17 @@ Si on exécute le code cela donne :
 
 `stop` : arrête l’exécution du programme
 
-`!commandes!` : affiche les commandes
+`:commandes:` : affiche les commandes
 
 ### À venir :
+
+`entrer()` afficher ce qui est dans (), l’utilisateur peut entrer du texte durant l’exécution de cette ligne et envoyer avec la touche (entrer)
+
+`[entrée]` renvoie ce que l’utilisateur du programme a entré en dernier
+
+    Exemple :
+    entrer(“Nombre 1 :“)
+    var_a = [entrée]   
+    entrer(“Nombre 2 :“)
+    var_b = [entrée]
+    afficher(a+b)
