@@ -58,6 +58,8 @@ Si on exécute le code cela donne :
 
 `:commandes:` : affiche les commandes
 
+`:suppr: (touche)` : définie la touche supprimer sur (touche). Définie de base sur `$`
+
 ### À venir :
 
 `entrer()` afficher ce qui est dans (), l’utilisateur peut entrer du texte durant l’exécution de cette ligne et envoyer avec la touche (entrer)
@@ -70,3 +72,10 @@ Si on exécute le code cela donne :
     entrer(“Nombre 2 :“)
     var_b = [entrée]
     afficher(a+b)
+Si on exécute le code ça donne :
+ 
+    Nombre 1 :
+    >> 5 //l’utilisateur peut mettre ce qu’il veut
+    Nombre 2 :
+    >> 7 //l’utilisateur peut mettre ce qu’il veut
+    12
